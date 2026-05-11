@@ -1,0 +1,14 @@
+# Dependencias principales para Django
+Django==5.2.7
+channels==4.3.1
+daphne==4.2.1
+
+# Dependencias para detección de personas con YOLO
+ultralytics==8.3.221
+opencv-python==4.10.0.84
+numpy>=1.23,<2.0
+torch==2.5.1
+torchvision==0.20.1
+
+# Dependencias adicionales de Django
+djangorestframework==3.16.0
