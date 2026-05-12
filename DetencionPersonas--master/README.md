@@ -19,7 +19,7 @@ Sistema de visión por computadora para la detección y conteo de personas en ti
 
 ---
 
-# DOCUMENTACIÓN TÉCNICA
+# DOCUMENTACIÓN TÉCNICA.
 
 ---
 
