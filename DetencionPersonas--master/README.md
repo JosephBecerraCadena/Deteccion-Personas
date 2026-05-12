@@ -13,7 +13,7 @@ Sistema de visión por computadora para la detección y conteo de personas en ti
 6. [Pruebas](#pruebas)
 7. [Tecnologías Utilizadas](#tecnologías-utilizadas)
 
-### Documentación de Usuario
+### Documentación de Usuario.
 8. [Guía de Usuario](#documentación-de-usuario)
 9. [Solución de Problemas](#solución-de-problemas)
 
